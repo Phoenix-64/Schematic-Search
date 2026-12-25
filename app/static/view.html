@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Schematic</title><link rel="stylesheet" href="/static/style.css"></head><body class="viewer">
+<header><a class="btn" href="/">Back</a><h1 id="name"></h1>
+<input id="q" placeholder="C37" aria-label="Part label"><button id="find">Find / next</button><button id="add">Add here</button>
+<span id="edit" hidden><button id="ren">Rename marker</button><button id="move">Move</button><button id="del">Delete marker</button></span>
+<label><input id="all" type="checkbox"> Show all</label><button id="fit">Fit</button>
+<a class="btn" id="export">Export JSON</a><label class="btn">Import JSON<input id="import" type="file" accept=".json" hidden></label>
+<span id="status" role="status"></span></header>
+<div id="vp"><div id="stage"><img id="img" alt="" draggable="false"></div></div>
+<script src="/static/view.js"></script></body></html>

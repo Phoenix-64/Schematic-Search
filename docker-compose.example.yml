@@ -1,0 +1,10 @@
+services:
+  schematic-search:
+    build:
+      context: https://github.com/YOUR_USER/schematic-search.git#main
+    image: schematic-search
+    ports:
+      - "8080:8000"
+    volumes:
+      - ./data:/data
+    restart: unless-stopped
